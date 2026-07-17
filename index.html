@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ecommerce-website</title>
+    <style>
+      *{
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+      }
+      img{
+        width: 400px;
+        overflow: hidden;
+        min-height: 60%;
+      }
+      h2{
+        font-size: 30px;
+      }
+      p{
+        color: grey;
+      }
+      button{
+        background-color: black;
+        color: white;
+        border: none;
+        padding: 1rem;
+        font-size: 16px;
+        border-radius: 6px;
+      }
+      body{
+        font-family: 'Inter', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* border: 1px solid rgb(174, 0, 255); */
+      }
+      body #root{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: row;
+        flex-wrap: wrap;
+        /* border: 1px solid rgb(17, 0, 255); */
+        width: 90%;
+      }
+      #root .card-area{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100vw;
+      }
+      #root .card-area .item-card{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        overflow: hidden;
+        width: 20%;
+        max-width: 30%;
+        height: 520px;
+        border-radius: 12px;
+        padding: 1rem;
+        margin: 1rem;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.196);
+      }
+      .item-card .text-area{
+        display: flex;
+        align-items: left;
+        justify-content: space-between;
+        flex-direction: column;
+        /* border: 1px solid red; */
+        min-height: 40%;
+        min-width: 100%;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
